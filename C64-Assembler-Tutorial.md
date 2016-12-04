@@ -4,15 +4,6 @@ By Cruzer/CML
 
 Updated 2001-12-29 
 
-
-## Contents
-
-Intro 
-   How to get started, something about MC-mon's/assemblers/cross-assemblers, hex numbers, etc.
-Move commands 
-Math/logical commands 
-Compare/Branch commands  
-
 Intro
 
 This tutorial is intented for newbies who wanna code c64 assembler for the first time, aswell as oldies who want to get it freshened up after years of lameness... I will try to write it as softcore/easy as possible, so everyone should have a chance to try out the magical world of C64 machine code/assembler.
