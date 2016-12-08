@@ -56,7 +56,7 @@ Well, there you have it, your first 1×2 font scroller, your challenge for next 
        	LDA $DC0D    ;CIA1: CIA Interrupt Control Register
         LDA $DD0D    ;CIA2: CIA Interrupt Control Register
         CLI 
--	JMP -
+    -	JMP -
 
 
 
